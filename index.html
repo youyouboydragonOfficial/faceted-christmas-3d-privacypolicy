@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;" />
+  <title>Privacy Policy | Diamond Christmas 3D</title>
+  <meta name="description" content="Official privacy policy for Diamond Christmas 3D — 100% offline Windows full-screen 3D desktop interior app built with luminous diamond (◇) crystals." />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress"></div>
+  <canvas id="prism-bg" aria-hidden="true"></canvas>
+
+  <div class="aurora-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Sticky Glass Header -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <img class="brand-icon" src="./assets/icon.png" alt="Diamond Christmas 3D" />
+        <span>
+          <span class="brand-name">Diamond Christmas 3D</span>
+          <span class="brand-sub" data-i18n="brandSub">公式プライバシーポリシー</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="#overview" data-i18n="navOverview">概要</a>
+          <a href="#policy" data-i18n="navPolicy">ポリシー</a>
+          <a href="#faq" data-i18n="navFaq">FAQ</a>
+          <a href="#contact" data-i18n="navContact">お問い合わせ</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button class="lang-btn active" type="button" data-lang="ja">日本語</button>
+          <button class="lang-btn" type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page-wrap">
+    <!-- Hero + Live 3D ◇ Tree Preview -->
+    <section class="hero-grid">
+      <div>
+        <div class="hero-badge" data-i18n="heroBadge">◇ 100% オフライン・ゼロデータ収集</div>
+        <h1 class="hero-title">
+          <span data-i18n="heroTitlePre">きらめく立体◇の世界を、</span><br />
+          <span class="prismatic-text" data-i18n="heroTitleAccent">完全オフラインの安心とともに。</span>
+        </h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Windows 向けフルスクリーン・デスクトップインテリア「Diamond Christmas 3D」は、お客様の個人情報や利用履歴を一切収集・送信せず、すべて端末内で完結して動作します。
+        </p>
+
+        <div class="hero-meta-row">
+          <div class="meta-chip"><span>◇</span> <span data-i18n="chipVersionLabel">対象バージョン</span>: <strong>v1.1.0</strong></div>
+          <div class="meta-chip"><span>◇</span> <span data-i18n="chipUpdatedLabel">最終改定日</span>: <strong data-i18n="chipUpdatedVal">2026年11月29日</strong></div>
+          <div class="meta-chip"><span>◇</span> <span data-i18n="chipDevLabel">開発者</span>: <strong>youyouboydragon_studio</strong></div>
+        </div>
+      </div>
+
+      <div class="preview-card">
+        <div class="preview-header">
+          <span class="live-pill"><span class="live-dot"></span> <span data-i18n="previewTitle">◇ リアルタイム3Dプレビュー</span></span>
+          <span>Windows 10 / 11</span>
+        </div>
+        <canvas id="hero-tree-canvas"></canvas>
+        <div class="preview-themes">
+          <span class="preview-hint" data-i18n="previewHint">ドラッグで回転・配色テーマをクリック</span>
+          <div class="theme-pills" role="group" aria-label="Preview themes">
+            <button class="preview-theme-btn active" type="button" data-theme="classic" title="Classic" style="background:linear-gradient(135deg,#137a46,#ff4b5c,#ffd15c);"></button>
+            <button class="preview-theme-btn" type="button" data-theme="aurora" title="Aurora" style="background:linear-gradient(135deg,#16877a,#59ffd7,#62b6ff);"></button>
+            <button class="preview-theme-btn" type="button" data-theme="gold" title="Gold" style="background:linear-gradient(135deg,#1d6847,#ffe28a,#fff7db);"></button>
+            <button class="preview-theme-btn" type="button" data-theme="midnight" title="Midnight" style="background:linear-gradient(135deg,#146e59,#ff5c9b,#9c6bff);"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Key Pillars -->
+    <section id="overview" class="pillars-grid">
+      <article class="pillar-card reveal">
+        <div class="pillar-diamond">◇</div>
+        <h2 data-i18n="pillar1Title">完全オフライン動作</h2>
+        <p data-i18n="pillar1Desc">外部サーバーへの通信やアップデート照会、広告・解析SDKの読み込みを一切行いません。ネット未接続でも全機能が使えます。</p>
+      </article>
+      <article class="pillar-card reveal">
+        <div class="pillar-diamond">◈</div>
+        <h2 data-i18n="pillar2Title">個人情報・テレメトリゼロ</h2>
+        <p data-i18n="pillar2Desc">アカウント登録、位置情報、操作ログ、クラッシュレポートなどの個人データ収集は一切ありません。</p>
+      </article>
+      <article class="pillar-card reveal">
+        <div class="pillar-diamond">◆</div>
+        <h2 data-i18n="pillar3Title">端末内設定のみ保存</h2>
+        <p data-i18n="pillar3Desc">テーマ・時計表示・マルチモニター設定などは、お使いのPC内の設定ファイルにのみ保存されます。</p>
+      </article>
+    </section>
+
+    <!-- Numbered Policy Sections -->
+    <section id="policy">
+      <div class="section-header-bar reveal">
+        <span class="diamond-bullet">◇</span>
+        <h2 data-i18n="policySectionHeading">プライバシーポリシー条項</h2>
+      </div>
+
+      <div class="policy-grid">
+        <article class="policy-card reveal">
+          <h3><span class="policy-num">01</span><span data-i18n="p1Title">取得する情報について（データ収集ゼロ）</span></h3>
+          <p data-i18n="p1Body">本アプリ「Diamond Christmas 3D」は、氏名・メールアドレス・IPアドレス・端末識別子・位置情報・利用統計（テレメトリ）などの個人情報および行動データを一切収集しません。</p>
+        </article>
+
+        <article class="policy-card reveal">
+          <h3><span class="policy-num">02</span><span data-i18n="p2Title">端末内に保存される設定データ</span></h3>
+          <p data-i18n="p2Body">快適にご利用いただくため、お客様が変更した表示設定のみをお使いの Windows 端末内に保存します。これらの情報が外部へ送信されることはありません。</p>
+          <ul>
+            <li data-i18n="p2List1">保存場所：<code>%APPDATA%\diamond-christmas-3d\settings.json</code></li>
+            <li data-i18n="p2List2">保存内容：表示シーン（ルーム / 3Dツリー）、配色テーマ、◇造形、時計表示、スリープ抑止、マルチモニター設定</li>
+            <li data-i18n="p2List3">削除方法：アプリをアンインストールするか、上記フォルダを削除することで完全に消去できます。</li>
+          </ul>
+        </article>
+
+        <article class="policy-card reveal">
+          <h3><span class="policy-num">03</span><span data-i18n="p3Title">外部通信・広告・解析ツールについて</span></h3>
+          <p data-i18n="p3Body">本アプリには広告配信モジュール、アクセス解析（Google Analytics 等）、SNSトラッカー、外部フォントや外部スクリプトの読み込みは一切含まれていません。厳格なコンテンツセキュリティポリシー（<code>default-src 'self'</code>）のもと、完全にローカルリソースのみで動作します。</p>
+        </article>
+
+        <article class="policy-card reveal">
+          <h3><span class="policy-num">04</span><span data-i18n="p4Title">Windows システム機能の利用範囲</span></h3>
+          <p data-i18n="p4Body">デスクトップインテリアとしての表示機能を実現するため、以下の OS 機能をローカル処理のみに限定して使用します。</p>
+          <ul>
+            <li data-i18n="p4List1"><strong>システム時刻の読み取り</strong>：画面左上および暖炉上の3D ◇時計に現在時刻を表示するためのみに使用します。</li>
+            <li data-i18n="p4List2"><strong>ディスプレイ情報の取得</strong>：接続されたマルチモニターの解像度・配置に合わせてフルスクリーン表示するために使用します。</li>
+            <li data-i18n="p4List3"><strong>スリープ抑止（任意設定）</strong>：ユーザーが「表示中の画面スリープを抑止」をオンにしている間のみ、モニターの自動消灯を防止します。</li>
+          </ul>
+        </article>
+
+        <article class="policy-card reveal">
+          <h3><span class="policy-num">05</span><span data-i18n="p5Title">サードパーティ製オープンソースライブラリ</span></h3>
+          <p data-i18n="p5Body">本アプリの描画および実行基盤には、MIT License で提供されるオープンソースソフトウェア（Electron、Three.js）をローカル同梱して使用しています。これらが外部へ通信を行うことはありません。</p>
+        </article>
+
+        <article class="policy-card reveal">
+          <h3><span class="policy-num">06</span><span data-i18n="p6Title">お子様のプライバシー・改定・お問い合わせ</span></h3>
+          <p data-i18n="p6Body">本アプリは個人情報を一切収集しないため、13歳未満のお子様を含むあらゆる年齢層の方に安全にご利用いただけます。今後機能追加等によりポリシーを改定する場合は、本ページ上で改定日を更新してお知らせします。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq-card reveal">
+      <div class="section-header-bar">
+        <span class="diamond-bullet">◇</span>
+        <h2 data-i18n="faqHeading">よくあるご質問（FAQ）</h2>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" type="button">
+          <span data-i18n="faq1Q">本当にインターネットに接続せずに使えますか？</span>
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a" data-i18n="faq1A">はい。3D描画ライブラリを含めすべてのプログラムがアプリ内に同梱されているため、完全にオフラインの環境でもすべての機能（時計表示・テーマ切替・マルチモニター等）が動作します。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-i18n="faq2Q">PCのカメラ・マイク・ファイルにアクセスしますか？</span>
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a" data-i18n="faq2A">いいえ。カメラ・マイク・位置情報・通知・ユーザー書類フォルダ等へのアクセス権限は一切要求せず、メインプロセス側で権限要求をすべて拒否する設定になっています。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-i18n="faq3Q">時計の時刻はどこから取得していますか？</span>
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a" data-i18n="faq3A">外部の時刻サーバーへ通信するのではなく、お使いの Windows PC に設定されているローカルのシステム時刻を直接読み取って表示しています。</div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-banner reveal">
+      <div>
+        <h2 data-i18n="contactTitle">お問い合わせ・サポート</h2>
+        <p data-i18n="contactDesc">プライバシーポリシーやアプリの動作に関するご質問は、開発者サポート窓口までお気軽にお問い合わせください。</p>
+        <p style="margin-top:6px;"><code>youyouboydragon.dev.support@gmail.com</code></p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn-primary" href="mailto:youyouboydragon.dev.support@gmail.com?subject=Diamond%20Christmas%203D%20Support">
+          <span>◇</span> <span data-i18n="btnEmail">メールで問い合わせる</span>
+        </a>
+        <button id="btn-copy-email" class="btn-secondary" type="button">
+          <span data-i18n="btnCopy">アドレスをコピー</span>
+        </button>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span data-i18n="footerRight">© 2026 youyouboydragon_studio — Diamond Christmas 3D</span>
+      <span>Microsoft Store Ready · Offline Privacy Verified</span>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
