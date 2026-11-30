@@ -12,7 +12,7 @@
       heroBadge: '◇ 100% オフライン・ゼロデータ収集',
       heroTitlePre: 'きらめく立体◇の世界を、',
       heroTitleAccent: '完全オフラインの安心とともに。',
-      heroDesc: 'Windows 向けフルスクリーン・デスクトップインテリア「Diamond Christmas 3D」は、お客様の個人情報や利用履歴を一切収集・送信せず、すべて端末内で完結して動作します。',
+      heroDesc: 'Windows 向けフルスクリーン・デスクトップインテリア「Faceted Christmas 3D」は、お客様の個人情報や利用履歴を一切収集・送信せず、すべて端末内で完結して動作します。',
       chipVersionLabel: '対象バージョン',
       chipUpdatedLabel: '最終改定日',
       chipUpdatedVal: '2026年11月29日',
@@ -27,10 +27,10 @@
       pillar3Desc: 'テーマ・時計表示・マルチモニター設定などは、お使いのPC内の設定ファイルにのみ保存されます。',
       policySectionHeading: 'プライバシーポリシー条項',
       p1Title: '取得する情報について（データ収集ゼロ）',
-      p1Body: '本アプリ「Diamond Christmas 3D」は、氏名・メールアドレス・IPアドレス・端末識別子・位置情報・利用統計（テレメトリ）などの個人情報および行動データを一切収集しません。',
+      p1Body: '本アプリ「Faceted Christmas 3D」は、氏名・メールアドレス・IPアドレス・端末識別子・位置情報・利用統計（テレメトリ）などの個人情報および行動データを一切収集しません。',
       p2Title: '端末内に保存される設定データ',
       p2Body: '快適にご利用いただくため、お客様が変更した表示設定のみをお使いの Windows 端末内に保存します。これらの情報が外部へ送信されることはありません。',
-      p2List1: '保存場所：<code>%APPDATA%\\diamond-christmas-3d\\settings.json</code>',
+      p2List1: '保存場所：<code>%APPDATA%\\faceted-christmas-3d\\settings.json</code>',
       p2List2: '保存内容：表示シーン（全6種類）、自動切替間隔、配色テーマ、造形（◇ / ■）、時計・カウントダウン表示、スリープ抑止、マルチモニター設定',
       p2List3: '削除方法：アプリをアンインストールするか、上記フォルダを削除することで完全に消去できます。',
       p3Title: '外部通信・広告・解析ツールについて',
@@ -56,7 +56,7 @@
       btnEmail: 'メールで問い合わせる',
       btnCopy: 'アドレスをコピー',
       copiedText: 'コピーしました ✓',
-      footerRight: '© 2026 youyouboydragon_studio — Diamond Christmas 3D'
+      footerRight: '© 2026 youyouboydragon_studio — Faceted Christmas 3D'
     },
     en: {
       brandSub: 'Official Privacy Policy',
@@ -67,7 +67,7 @@
       heroBadge: '◇ 100% Offline · Zero Data Collection',
       heroTitlePre: 'Luminous 3D ◇ Crystals, ',
       heroTitleAccent: 'Built on Complete Local Privacy.',
-      heroDesc: 'Diamond Christmas 3D is a full-screen Windows desktop interior app that runs 100% locally on your device. It never collects, stores externally, or transmits any personal data or usage telemetry.',
+      heroDesc: 'Faceted Christmas 3D is a full-screen Windows desktop interior app that runs 100% locally on your device. It never collects, stores externally, or transmits any personal data or usage telemetry.',
       chipVersionLabel: 'Target Version',
       chipUpdatedLabel: 'Last Updated',
       chipUpdatedVal: 'November 29, 2026',
@@ -82,10 +82,10 @@
       pillar3Desc: 'Your chosen scene, theme, clock visibility, and display settings are stored strictly in a local file on your PC.',
       policySectionHeading: 'Privacy Policy Terms',
       p1Title: 'Information We Collect (None)',
-      p1Body: 'Diamond Christmas 3D does not collect, process, or share any personally identifiable information, device identifiers, IP addresses, location data, or usage telemetry.',
+      p1Body: 'Faceted Christmas 3D does not collect, process, or share any personally identifiable information, device identifiers, IP addresses, location data, or usage telemetry.',
       p2Title: 'Local Configuration Storage',
       p2Body: 'To remember your visual preferences between launches, the app saves a local configuration file exclusively on your Windows device. This file never leaves your computer.',
-      p2List1: 'Storage Path: <code>%APPDATA%\\diamond-christmas-3d\\settings.json</code>',
+      p2List1: 'Storage Path: <code>%APPDATA%\\faceted-christmas-3d\\settings.json</code>',
       p2List2: 'Stored Items: Scene mode (6 scenes), slideshow interval, color theme, crystal/cube geometry style, clock & countdown options, sleep prevention toggle, and multi-monitor layout.',
       p2List3: 'Removal: Uninstalling the app or deleting the folder above removes all saved preferences.',
       p3Title: 'No External Networking, Ads, or Trackers',
@@ -107,11 +107,11 @@
       faq3Q: 'Where does the clock get the current time?',
       faq3A: 'Directly from your local Windows system clock—no external NTP or web requests are ever made.',
       contactTitle: 'Contact & Support',
-      contactDesc: 'If you have any questions about this Privacy Policy or Diamond Christmas 3D, please contact our support email.',
+      contactDesc: 'If you have any questions about this Privacy Policy or Faceted Christmas 3D, please contact our support email.',
       btnEmail: 'Send Email',
       btnCopy: 'Copy Email',
       copiedText: 'Copied ✓',
-      footerRight: '© 2026 youyouboydragon_studio — Diamond Christmas 3D'
+      footerRight: '© 2026 youyouboydragon_studio — Faceted Christmas 3D'
     }
   };
 
