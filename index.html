@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;" />
   <title>Privacy Policy | Faceted Christmas 3D</title>
-  <meta name="description" content="Official privacy policy for Faceted Christmas 3D — 100% offline Windows full-screen 3D desktop interior app built with luminous faceted (◇ / ■) crystals." />
+  <meta name="description" content="Official privacy policy for Faceted Christmas 3D — Windows full-screen 3D desktop interior app built with luminous faceted (◇ / ■) crystals, zero personal data collection, and optional public HTTPS clock sync." />
   <link rel="icon" type="image/png" href="./assets/icon.png" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
@@ -50,18 +50,18 @@
     <!-- Hero + Live 3D ◇ Tree Preview -->
     <section class="hero-grid">
       <div>
-        <div class="hero-badge" data-i18n="heroBadge">◇ 100% オフライン・ゼロデータ収集</div>
+        <div class="hero-badge" data-i18n="heroBadge">◇ ゼロ個人データ収集・オフライン対応</div>
         <h1 class="hero-title">
           <span data-i18n="heroTitlePre">きらめく立体◇の世界を、</span><br />
-          <span class="prismatic-text" data-i18n="heroTitleAccent">完全オフラインの安心とともに。</span>
+          <span class="prismatic-text" data-i18n="heroTitleAccent">プライバシー優先の安心とともに。</span>
         </h1>
         <p class="hero-desc" data-i18n="heroDesc">
-          Windows 向けフルスクリーン・デスクトップインテリア「Faceted Christmas 3D」は、お客様の個人情報や利用履歴を一切収集・送信せず、すべて端末内で完結して動作します。
+          Windows 向けフルスクリーン・デスクトップインテリア「Faceted Christmas 3D」は、お客様の個人情報や利用履歴を一切収集・送信しません。時計精度を保つための公開時刻サーバー参照のみを行い、オフラインでも全機能が動作します。
         </p>
 
         <div class="hero-meta-row">
-          <div class="meta-chip"><span>◇</span> <span data-i18n="chipVersionLabel">対象バージョン</span>: <strong>v1.1.0</strong></div>
-          <div class="meta-chip"><span>◇</span> <span data-i18n="chipUpdatedLabel">最終改定日</span>: <strong data-i18n="chipUpdatedVal">2026年11月29日</strong></div>
+          <div class="meta-chip"><span>◇</span> <span data-i18n="chipVersionLabel">対象バージョン</span>: <strong>v1.2.0</strong></div>
+          <div class="meta-chip"><span>◇</span> <span data-i18n="chipUpdatedLabel">最終改定日</span>: <strong data-i18n="chipUpdatedVal">2026年12月3日</strong></div>
           <div class="meta-chip"><span>◇</span> <span data-i18n="chipDevLabel">開発者</span>: <strong>youyouboydragon_studio</strong></div>
         </div>
       </div>
@@ -88,8 +88,8 @@
     <section id="overview" class="pillars-grid">
       <article class="pillar-card reveal">
         <div class="pillar-diamond">◇</div>
-        <h2 data-i18n="pillar1Title">完全オフライン動作</h2>
-        <p data-i18n="pillar1Desc">外部サーバーへの通信やアップデート照会、広告・解析SDKの読み込みを一切行いません。ネット未接続でも全機能が使えます。</p>
+        <h2 data-i18n="pillar1Title">最小限の時刻同期通信のみ</h2>
+        <p data-i18n="pillar1Desc">広告・解析・アップデートトラッキング等は一切ありません。正確な時計表示がONの場合のみ公開HTTPSサーバーから時刻を取得し、オフライン時はPC時計で動作します。</p>
       </article>
       <article class="pillar-card reveal">
         <div class="pillar-diamond">◈</div>
@@ -127,15 +127,15 @@
         </article>
 
         <article class="policy-card reveal">
-          <h3><span class="policy-num">03</span><span data-i18n="p3Title">外部通信・広告・解析ツールについて</span></h3>
-          <p data-i18n="p3Body">本アプリには広告配信モジュール、アクセス解析（Google Analytics 等）、SNSトラッカー、外部フォントや外部スクリプトの読み込みは一切含まれていません。厳格なコンテンツセキュリティポリシー（<code>default-src 'self'</code>）のもと、完全にローカルリソースのみで動作します。</p>
+          <h3><span class="policy-num">03</span><span data-i18n="p3Title">外部通信（時刻同期のみ）・広告/解析ゼロ</span></h3>
+          <p data-i18n="p3Body">本アプリには広告配信モジュール、アクセス解析（Google Analytics 等）、SNSトラッカー、個人識別情報の外部送信は一切含まれていません。「正確な時刻を自動同期」が有効な場合のみ、現在時刻の誤差補正を目的として公開 HTTPS エンドポイント（Google Edge・Cloudflare Edge・Microsoft Edge・timeapi.io）へ最小限の匿名の時刻照会リクエストを送信します。この設定はいつでも設定画面からOFFにできます。</p>
         </article>
 
         <article class="policy-card reveal">
           <h3><span class="policy-num">04</span><span data-i18n="p4Title">Windows システム機能の利用範囲</span></h3>
           <p data-i18n="p4Body">デスクトップインテリアとしての表示機能を実現するため、以下の OS 機能をローカル処理のみに限定して使用します。</p>
           <ul>
-            <li data-i18n="p4List1"><strong>システム時刻の読み取り</strong>：画面左上および暖炉上の3D ◇時計に現在時刻を表示するためのみに使用します。</li>
+            <li data-i18n="p4List1"><strong>時刻の取得と補正</strong>：画面左上および暖炉上の3D ◇時計とクリスマスカウントダウンを表示するため、システム時刻と（設定ON時は）公開時刻サーバーからの補正値を使用します。</li>
             <li data-i18n="p4List2"><strong>ディスプレイ情報の取得</strong>：接続されたマルチモニターの解像度・配置に合わせてフルスクリーン表示するために使用します。</li>
             <li data-i18n="p4List3"><strong>スリープ抑止（任意設定）</strong>：ユーザーが「表示中の画面スリープを抑止」をオンにしている間のみ、モニターの自動消灯を防止します。</li>
           </ul>
@@ -181,7 +181,7 @@
           <span data-i18n="faq3Q">時計の時刻はどこから取得していますか？</span>
           <span class="faq-chevron">▼</span>
         </button>
-        <div class="faq-a" data-i18n="faq3A">外部の時刻サーバーへ通信するのではなく、お使いの Windows PC に設定されているローカルのシステム時刻を直接読み取って表示しています。</div>
+        <div class="faq-a" data-i18n="faq3A">「正確な時刻を自動同期」がON（初期設定）のときは、無料の公開 HTTPS 時刻サーバー（Cloudflare / Google / Microsoft / timeapi.io）と通信遅延（RTT）を加味して正確な時刻オフセットを算出し表示します。オフライン環境または設定OFF時は Windows PC のシステム時計へ自動フォールバックします。</div>
       </div>
     </section>
 
